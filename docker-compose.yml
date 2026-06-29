@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  task-queue:
+    build: .
+    ports:
+      - "8080:8080"
+    volumes:
+      # Mount the sqlite db file to the host so data persists across container restarts
+      - ./data:/app/data
+    environment:
+      - DB_PATH=/app/data/queue.db

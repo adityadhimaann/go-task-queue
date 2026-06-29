@@ -1,0 +1,11 @@
+# Binaries
+/bin/
+task-queue
+
+# Database files
+*.db
+queue.db
+/data/
+
+# OS specific files
+.DS_Store
